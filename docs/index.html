@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploring HTML Elements</title>
+    <style>
+        h1 {
+            color: blue;
+        }
+        [data-role="highlight"] {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Exploring HTML Elements-->
+    <section>
+        <h1>Hello HTML World</h1>
+        <h2 data-role="highlight"> Lab Parts 1-4</h2>
+        <hr>
+        <p title="Did you mouse me?">Soon you will &hearts; HTML as much as I do!</p>
+        <p>Another          paragraph here
+        <p>And another!
+        <p>I    r      e    a   l  l y like WHITESPACE &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;don't you?</P>
+        <pre>
+            What
+                    about now?
+        </pre>
+        <!-- Warning: marquee is deprecated in HTML5 and may not work in all browsers-->
+        <marquee>This is fun isn't it?</marquee>
+        <p>day ever!</p>
+        <yes-sir>It complete is a <b>great</b> day for writing trashy HTML!</yes-sir>
+    </section>
+    <hr>
+    <main>
+        <header>
+            <a class="logo" href="index.html">
+                <img src="https://media.istockphoto.com/id/1124523998/photo/wonderlust-solo-traveler-mountaineer-woman-high-up-in-beautiful-mountain-panorama.jpg?s=612x612&w=0&k=20&c=abV2I-v2n-LPxpivaYGsOODquetsUztt4NpNkxRol78=" alt="Mountain Logo">
+            </a>
+            <h2 data-role="highlight">Exploration of HTML Tags</h2>
+        </header>
+        <hgroup>
+            <h3>Input Tag Usage</h3>
+            <p>Including color wheel and date selector</p>
+        </hgroup>
+        <input type="color" value="#ff0000">
+        <input type="date" value="2024-06-01">
+        <article>
+            <h3>My Favorite Websites</h3>
+            <ol>
+                <li><a href="https://sandiego.edu">University of San Diego</a></li>
+                <li><a href="https://chatgpt.com">ChatGPT</a></li>
+                <li><a href="https://github.com">GitHub</a></li>
+            </ol>
+        </article>
+        <section>
+            <h3>My Favorite Foods</h3>
+            <ul>
+                <li>Sushi</li>
+                <li>Steak</li>
+                <li>Pizza</li>
+            </ul>
+        </section>
+        <p> This is a sentence</p>
+        <aside>
+            <p> This is an aside tag, marking up the paragraph </p>
+        </aside>
+        <p> This is another sentence</p>
+        <!--Example Search Bar-->
+        <section>
+            <h3>Search</h3>
+            <search>
+                <form action="./search/">
+                <label for="movie">Find a Movie</label>
+                <input type="search" id="movie" name="q">
+                <button type="submit">Search</button>
+                </form>
+            </search>
+        </section>
+        <blockquote cite="https://sandiego.edu">
+            <p> The University of San Diego is a private Roman Catholic research university in San Diego, California.</p>
+        </blockquote>
+        <dl>
+            <dt>Item</dt>
+            <dd>Description of item</dd>
+        </dl>
+        <div>
+            <p>This is a div tag</p>
+            <span>This is a span tag</span>
+        </div>
+        <figure>
+            <img src="https://www.sandiego.edu/facilities/images/campus.jpg" alt="USD Campus">
+            <figcaption>University of San Diego Campus</figcaption>
+        </figure>
+        <menu>
+            <li>Menu Item 1</li>
+            <li>Menu Item 2</li>
+            <li>Menu Item 3</li>
+        </menu>
+        <hr>
+        <section>
+            <h3>Inline Text Semantics</h3>
+            <p>You can use <abbr>css</abbr> to style HTML elements</p>
+            <p><b>This is bold text</b></p>
+            <p><strong>This is strong text</strong></p>
+            <p><i>This is italic text</i></p>
+            <p><em>This is emphasized text</em></p>
+            <p><mark>This text is marked</mark></p>
+            <p><small>This is small text</small></p>
+            <p><sub>This is subscript text</sub></p>
+            <p><sup>This is superscript text</sup></p>
+            <p><del>This text is deleted</del></p>
+            <p><ins>This text is inserted</ins></p> 
+            <p><code>This is code text</code></p>
+            <p><var>This is variable text</var></p>
+            <p><s>This text is strikethrough</s></p>
+            <p><u>This text is underlined</u></p>
+            <p><bdi>bdi tag usage</bdi></p>
+            <p><bdo dir="rtl">bdo tag usage</bdo></p>
+            <p><time datetime="2024-06-01">June 1, 2024</time></p>
+            <p><wbr>Thisisaverylongwordthatmightneedabreak<wbr></p>
+        </section>
+        <hr>
+        <section>
+            <h3>Media Tags</h3>
+            <map name="example-map">
+                <area shape="rect" coords="34,44,270,350" alt="Example Area" href="https://sandiego.edu">
+            </map>
+            <img src="https://www.sandiego.edu/facilities/images/campus.jpg" alt="USD Campus" usemap="#example-map">
+
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>    
+            
+            <video width="320" height="240" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+        <hr>
+        <section>
+            <h3>Scripting</h3>
+            <canvas id="myCanvas" width="100" height="100" style="border:1px solid #000000;">
+                Your browser does not support the canvas element.
+            </canvas>
+            <noscript>
+                Your browser does not support JavaScript!
+            </noscript>
+            <!--Inserting JS Code-->
+            <script>
+                var c = document.getElementById("myCanvas");
+                var ctx = c.getContext("2d");
+                ctx.fillStyle = "green";
+                ctx.fillRect(0, 0, 100, 100);
+            </script>
+            <p id="datetime"></p>
+            <script>
+                const now = new Date();
+                document.getElementById("datetime").textContent = now.toLocaleString();
+            </script>
+        </section>
+        <hr>
+        <section>
+            <h3>Table Content</h3>
+            <!--border attribute of table is obsolete, typically use CSS for this-->
+            <table border="1">
+                <caption>Sample Table</caption>
+                <colgroup>
+                    <col span="1" style="background-color:lightgray">
+                    <col span="1" style="background-color:lightblue">
+                    <col span="1" style="background-color:lightgreen">
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th>Header 1</th>
+                        <th>Header 2</th>
+                        <th>Header 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Row 1, Cell 1</td>
+                        <td>Row 1, Cell 2</td>
+                        <td>Row 1, Cell 3</td>
+                    </tr>
+                    <tr>
+                        <td>Row 2, Cell 1</td>
+                        <td>Row 2, Cell 2</td>
+                        <td>Row 2, Cell 3</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Table Footer</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <hr>
+        <section>
+            <h3>Form Example</h3>
+            <form action="/submit" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required><br><br>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="1" max="120"><br><br>
+
+                <label for="bio">Bio:</label><br>
+                <textarea id="bio" name="bio" rows="4" cols="50"></textarea><br><br>
+
+                <input type="checkbox" id="subscribe" name="subscribe">
+                <label for="subscribe"> Subscribe to newsletter</label><br><br>
+                <input type="radio"><br><br>
+            
+                <input type="reset" value="Reset Form">
+                <input type="submit" value="Submit Form">
+            </form>
+
+            <progress value="70" max="100"> 70%</progress>
+            <meter value="2" min="0" max="10">2 out of 10</meter>
+            <button type="button" onclick="alert('Button Clicked!')">Click Me!</button>
+        </section>
+        <hr>
+        <section>
+            <h3>Interactive Elements</h3>
+            <details><summary>Click me</summary>Hidden text!</details>
+            <button onclick="d.showModal()">Open</button>
+            <dialog id="d">Hi! <button onclick="d.close()">Close</button></dialog>
+        </section>
+        <hr>
+    </main>
+    <hr>
+    <nav>
+        <a href="#top">Top of Page</a>
+    </nav>
+    <hr>
+    <footer>
+        <p>Contact the author of this page</p>
+        <p>Tyler Hayes</p>
+        <address>
+            <a href="mailto:tylerhayes@sandiego.edu">tylerhayes@sandiego.edu</a>
+        </address>
+    </footer>
+</body>
+</html>
